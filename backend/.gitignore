@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+vector_store/
+media/
+private_media/
+db.sqlite3
